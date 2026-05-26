@@ -1,0 +1,14 @@
+# Secretos locales — usar .env.example
+.env
+.env*.local
+
+# Dependencias y build
+node_modules/
+dist/
+
+# IDE / SO
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
